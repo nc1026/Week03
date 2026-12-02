@@ -8,10 +8,7 @@ public class CreatureHelper
         {
             return $"{creature.Name}|{creature.Species}|{creature.Energy}";
         }
-        else
-        {
-            return null;
-        }
+        return null;
     }
 
     public Creature? StringToCreature(string creatureString)
