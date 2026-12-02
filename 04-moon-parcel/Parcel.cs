@@ -6,6 +6,31 @@ public class Parcel
 
     public Parcel(string trackingCode, string destination, int weight)
     {
-        // TODO: Sett properties fra parameterne.
+        if (string.IsNullOrEmpty(trackingCode))
+        {
+            throw new NullReferenceException();
+        }
+        else
+        {
+            TrackingCode = trackingCode;
+        }
+
+        if (string.IsNullOrEmpty(destination))
+        {
+            throw new NullReferenceException();
+        }
+        else
+        {
+            Destination = destination;
+        }
+
+        if (weight <= 0)
+        {
+            throw new ArgumentException("Weight too low");
+        }
+        else
+        {
+            Weight = weight;
+        }
     }
 }

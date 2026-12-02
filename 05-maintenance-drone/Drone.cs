@@ -11,13 +11,16 @@ public class Drone
 
     public string Describe()
     {
-        // TODO
-        return "";
+        return $"Drone name: {Name} \nFlightHours: {FlightHours}";
     }
 
     public bool NeedsService()
     {
-        // TODO
+        if (FlightHours >= 100)
+        {
+            return true;
+        }
+
         return false;
     }
 }

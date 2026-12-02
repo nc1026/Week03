@@ -4,8 +4,7 @@ class Program
     {
         PrintTransmission("System ready");
         PrintTransmission("Dock", "Gate unlocked");
-
-        // TODO: Kall også din tredje overload.
+        PrintTransmission("Dock", "Gate jammed", true);
     }
 
     static void PrintTransmission(string message)
@@ -18,5 +17,11 @@ class Program
         Console.WriteLine($"[{sender}] {message}");
     }
 
-    // TODO: Lag tredje overload.
+    static void PrintTransmission(string sender, string message, bool priority)
+    {
+        if (priority)
+            Console.WriteLine($"PRIORITY - [{sender}] {message}");
+        else
+            Console.WriteLine($"[{sender}] {message}");
+    }
 }

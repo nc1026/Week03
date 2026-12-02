@@ -4,17 +4,37 @@ public class ArtifactCatalog
 
     public void Add(Artifact artifact)
     {
-        // TODO
+        if (artifact is null)
+        {
+            throw new NullReferenceException();
+        }
+
+        artifacts.Add(artifact);
     }
 
     public void PrintAll()
     {
-        // TODO
+        if (artifacts.Count > 0)
+        {
+            for (int i = 0; i < artifacts.Count; i++)
+            {
+                Console.WriteLine($"Artifact #{i+1}:\nName: {artifacts[i].Name}\nOrigin: {artifacts[i].Origin}\n");
+            }
+        }
     }
 
     public Artifact? FindByName(string name)
     {
-        // TODO: Finn manuelt med løkke.
+        if (!string.IsNullOrEmpty(name))
+        {
+            for (int i = 0; i < artifacts.Count; i++)
+            {
+                if (artifacts[i].Name == name)
+                {
+                    return artifacts[i];
+                }
+            }
+        }
         return null;
     }
 }
