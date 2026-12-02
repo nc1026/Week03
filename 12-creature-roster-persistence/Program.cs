@@ -17,6 +17,9 @@ List<Creature> creaturesFromFile = LoadFile(path);
 
 helper.PrintCreatures(creaturesFromFile);
 
+
+
+
 void InitializeFile(string path)
 {
     if (!File.Exists(path))

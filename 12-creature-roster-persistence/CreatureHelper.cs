@@ -36,7 +36,6 @@ public class CreatureHelper
                 }
                 else if (i == 2)
                 {
-                    creatureEnergy = 0;
                     int.TryParse(creatureArray[i], out creatureEnergy);
                 }
             }
