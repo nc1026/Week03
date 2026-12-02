@@ -21,21 +21,10 @@ public class CreatureHelper
 
         if (creatureArray.Length == 3)
         {
-            for (int i = 0; i < creatureArray.Length; i++)
-            {
-                if (i == 0)
-                {
-                    creatureName = creatureArray[i];
-                }
-                else if (i == 1)
-                {
-                    creatureSpecies = creatureArray[i];
-                }
-                else if (i == 2)
-                {
-                    int.TryParse(creatureArray[i], out creatureEnergy);
-                }
-            }
+            creatureName = creatureArray[0];
+            creatureSpecies = creatureArray[1];
+            int.TryParse(creatureArray[2], out creatureEnergy);
+        
             return new Creature(creatureName, creatureSpecies, creatureEnergy);
         }
         return null;
