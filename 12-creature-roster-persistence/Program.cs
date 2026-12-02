@@ -1,5 +1,3 @@
-using System.Runtime.CompilerServices;
-
 string path = "creatures.txt";
 
 CreatureHelper helper = new CreatureHelper();
